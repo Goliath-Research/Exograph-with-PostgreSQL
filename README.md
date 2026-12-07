@@ -157,6 +157,9 @@ temporarily set the image back to `postgres:18`.
 
 ## Course series
 
+Each course stands alone. [Relational Databases](https://github.com/Goliath-Research/Relational-Databases) is the catalog.
+
+0. [Introduction to Databases: Choosing the Right Database](https://github.com/Goliath-Research/Introduction-to-Databases) — optional prerequisite
 1. [SQLite with Python: Relational Database Foundations](https://github.com/Goliath-Research/SQLite-with-Python)
 2. [PostgreSQL with Python: Advanced Relational Databases](https://github.com/Goliath-Research/PostgreSQL-with-Python)
 3. **Exograph with PostgreSQL: Semantic Modeling & MCP** — this repository
